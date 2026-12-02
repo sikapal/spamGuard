@@ -44,7 +44,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_margin="6dp"
-                app:cardBackgroundColor="@color/red_container"
+                app:cardBackgroundColor="@color/primary"
                 app:cardCornerRadius="22dp"
                 app:cardElevation="0dp">
 
@@ -181,7 +181,7 @@
                         android:textColor="@color/text_primary"
                         android:textSize="15sp"
                         app:drawableStartCompat="@drawable/ic_dataset"
-                        app:drawableTint="@color/red_container"
+                        app:drawableTint="@color/primary"
                         tools:text="4459 messages d’entraînement" />
 
                     <TextView
@@ -194,7 +194,7 @@
                         android:textColor="@color/text_primary"
                         android:textSize="15sp"
                         app:drawableStartCompat="@drawable/ic_check_circle"
-                        app:drawableTint="@color/red_container"
+                        app:drawableTint="@color/primary"
                         tools:text="1115 messages de test" />
 
                     <com.google.android.material.divider.MaterialDivider
@@ -222,7 +222,7 @@
         android:layout_height="wrap_content"
         android:layout_gravity="center"
         android:indeterminate="true"
-        app:indicatorColor="@color/red_container" />
+        app:indicatorColor="@color/primary" />
 
     <!-- Erreur -->
     <LinearLayout
